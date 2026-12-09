@@ -39,7 +39,7 @@ This project draws inspiration from the following titles and engines:
 | [DeepSeek Chat](https://chat.deepseek.com/) | Code structure, game logic, and mechanics |
 | [ChatGPT](https://chat.openai.com/) | Icon and UI asset generation |
 | [PixAI](https://pixai.art/) | Character and background asset generation |
-| [Stable Diffusion Web](https://stablediffusionweb.com/) | Background and environmental design |
+| [Yeri AI (formerly Stable Diffusion Online)](https://yeri.ai/) | Background and environmental design |
 
 ---
 
